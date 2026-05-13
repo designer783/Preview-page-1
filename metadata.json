@@ -1,0 +1,8 @@
+{
+  "name": "VIN Scout Pro",
+  "description": "Premium vehicle data lookup and history report platform optimized for high conversion and trust.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

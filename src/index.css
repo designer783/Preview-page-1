@@ -1,0 +1,31 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --color-primary: #1e3a8a;
+  --color-accent: #facc15;
+  --color-accent-hover: #eab308;
+}
+
+@layer utilities {
+  .blur-text {
+    filter: blur(4px);
+    user-select: none;
+  }
+  
+  .glass-card {
+    background: rgba(255, 255, 255, 0.8);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+  }
+
+  .sticky-cta-shadow {
+    box-shadow: 0 -4px 20px rgba(0, 0, 0, 0.1);
+  }
+}
+
+body {
+  background-color: #f8fafc;
+  color: #0f172a;
+}
